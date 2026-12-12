@@ -4,6 +4,9 @@ price = None  # How much is the item?
 organic = None  # Is it organic?
 
 # TODO: Then, print each information one line at a time
+name = "chicken"
+price = 130
+organic = False
 print(name)
 print(price)
 print(organic)

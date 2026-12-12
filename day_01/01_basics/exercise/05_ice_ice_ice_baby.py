@@ -1,5 +1,5 @@
-ice = "Ice"
+ice = "Ice "
 baby = "Baby"
 
 # TODO: Print "Ice Ice Ice Baby" using + and *
-print()
+print(ice * 3, baby)
