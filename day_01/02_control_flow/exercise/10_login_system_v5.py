@@ -1,4 +1,6 @@
 # Expected username and password (you can change the value)
+#from docutils.nodes import admonition
+
 correct_username = "user"
 correct_password = "pass"
 admin_username = "admin"
@@ -9,6 +11,11 @@ username_input = input("Please provide username: ")
 password_input = input("Please provide password: ")
 
 # TODO: Notify user if credentials are valid or invalid
-correct_credentials = None
-print("Access Granted")
-print("Access Denied")
+correct_user_credentials = correct_username==username_input and correct_password==password_input
+correct_admin_credentials = username_input==admin_username and admin_password==password_input
+correct_credentials = correct_user_credentials or correct_admin_credentials
+if correct_credentials:
+    print("Access Granted")
+
+else:
+    print("Access Denied")
