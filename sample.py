@@ -1,7 +1,7 @@
-score = int(input())
 
-res = 0 <= score <=100
+def add(n1, n2):
+    result = n1+n2
+    print(result)
+    return(result)
+res = add(1,2)
 print(res)
-if(res){
-print("valid")
-}

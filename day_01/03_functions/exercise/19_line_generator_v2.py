@@ -5,5 +5,9 @@
 	...
 	Line number
 """
+def line_generator(line):
+    for i in range(line):
+        print("Line ",i+1)
+number=int(input())
+line_generator(number)
 
-# TODO: Use the function once

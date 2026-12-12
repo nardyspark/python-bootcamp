@@ -1,10 +1,15 @@
 # TODO: Ask the user for an integer input
-number = int(input("Pick a number: "))
-
+number = 10
+num = int(input())
+product=1
 # TODO: Print the multiplication table for that number
+for i in range(number):
+    product=number*(i+1)
+    print(num, "*", i+1, "=", product)
+
 """
 Example:
-number = 3
+number = 38
 
 3 x 1 = 3
 3 x 2 = 6

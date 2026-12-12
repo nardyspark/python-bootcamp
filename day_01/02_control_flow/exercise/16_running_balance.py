@@ -1,17 +1,20 @@
 total = 0
 running = True
+
 while running:
     command = input("Provide command: ")
 
     if command == "add":
-        # TODO: Ask for number
-        # TODO: Add that number to the total
-        # TODO: Print the current total
-        pass
+        print("Enter Number:")
+        num =int(input())
+        total = num+total
+        print("Total", total)
+
     if command == "sub":
-        # TODO: Ask for number
-        # TODO: Add that number to the total
-        # TODO: Print the current total
-        pass
+        print("Enter Number:")
+        num2=int(input())
+        total = total-num2
+        print("Total", total)
+
     elif command == "exit":
         running = False
