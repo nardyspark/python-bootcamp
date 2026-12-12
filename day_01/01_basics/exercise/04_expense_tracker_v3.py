@@ -1,7 +1,10 @@
 # TODO: Ask the user for three values
-expense_1 = 0  # Let the user enter a number
-expense_2 = 0  # Let the user enter a number
-expense_3 = 0  # Let the user enter a number
+print("Enter Expenses 1")
+expense_1 = int(input())
+print("Enter Expenses 2")
+expense_2 = int(input())
+print("Enter Expenses 3")
+expense_3 = int(input())
 
 # TODO: Then, print each information one line at a time
 print(expense_1)
@@ -12,4 +15,5 @@ total = expense_1 + expense_2 + expense_3
 print(total)
 
 # TODO: Format this part using f-strings
-print(expense_1, "+", expense_2, "+", expense_3, "=", total)
+final = f"{expense_1} + {expense_2} + {expense_3} = {total}"
+print(final)
