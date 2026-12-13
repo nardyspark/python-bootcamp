@@ -1,5 +1,11 @@
-student_scores = [98, 75, 100, 86, 100, 3]
+student_scores = [98, 75, 100, 86, 100, 100]
 
-# TODO: Print the average score
-average_score = None
-print(average_score)
+def ave(x,y):
+    aver = x/y
+    return aver
+
+length = len(student_scores)
+sumsof = sum(student_scores)
+
+aver = ave(sumsof, length)
+print(aver)

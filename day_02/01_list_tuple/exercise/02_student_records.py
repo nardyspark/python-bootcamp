@@ -1,13 +1,13 @@
+from enum import nonmember
+
 student_names = ("Juan", "Maria", "Joseph")
-student_scores = (70, 90, 81)
+student_scores = (100, 90, 10)
 
-# TODO: Print the student scores and names in the following format
-"""
-Student Records:
-    Student: Juan scored 70 in the exam.
-    Student: Maria scored 90 in the exam.
-    Student: Joseph scored 81 in the exam.
-"""
-print(f"Student: name scored score in the exam.")
+for sname, score in zip(student_names,student_scores):
+    print (f"your name is: {sname} your score is: {score}")
+    highest = None
+    if sname > highest:
+        highest=score
+        sname = sname
+    elif score >
 
-# Challenge: Print the highest scorer
