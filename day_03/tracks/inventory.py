@@ -1,7 +1,4 @@
-# Track: Inventory Management System
-# Build every part in this one file.
 
-# Product
 # TODO: Product(product_code, name, stock=0) stores all three values
 # TODO: restock(quantity) adds to stock
 # TODO: sell(quantity) takes from stock
@@ -32,8 +29,17 @@ class Product:
             self.name = new_name
     def __str__(self) -> str:
         return f"Account: {self.pcode} Name: {self.name} Quantity: {self.stock}"
-keyboard = Product(pcode="P001", name="Keyboard", stock=10)  # TODO: Product("P001", "Keyboard", 10)
+
+    def calculate_fee(self):
+        raise NotImplementedError
+
+keyboard = PhysicalProduct(pcode="P001", name="Keyboard", stock=10)  # TODO: Product("P001", "Keyboard", 10)
 # mouse = None  # TODO: Product("P002", "Mouse", 25)
+class PhysicalProduct(Product):
+    def __init__(self, pcode, name, stock, weight):
+        super().__init__(pcode, name, stock)
+
+
 
 keyboard.sell(30)
 keyboard.restock(3)
