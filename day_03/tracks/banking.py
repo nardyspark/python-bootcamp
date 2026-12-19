@@ -19,12 +19,13 @@ class BankAccount:
         else:
             self.balance+=amount
     def withdraw(self, amount):
-        if amount <= 0:
+        final_amount = amount+self.calculate_fee()
+        if final_amount <= 0:
             print("invalid input")
-        elif amount > self.balance:
+        elif final_amount > self.balance:
             print("insuficient fund")
         else:
-            self.balance-=amount
+            self.balance-=final_amount
     def rename (self, new_name):
         if new_name=="":
             print("invalid input")
@@ -32,7 +33,16 @@ class BankAccount:
             self.owner = new_name
     def __str__(self) -> str:
         return f"Account Number: {self.account_number} Account Name: {self.owner} Balance: {self.balance}"
-ana = BankAccount(account_number="A001",owner="Ana Reyes", balance=500)  # TODO: BankAccount("A001", "Ana Reyes", 5000)
+    def calculate_fee(self):
+        raise  NotImplementedError
+class SavingsAccount(BankAccount):
+    def calculate_fee(self):
+        return 0
+
+class CurrentAccount(BankAccount):
+    def calculate_fee(self):
+        return 15
+ana = CurrentAccount(account_number="A001",owner="Ana Reyes", balance=500)  # TODO: BankAccount("A001", "Ana Reyes", 5000)
 ben = BankAccount(account_number="A002",owner="Ben Cruz", balance=1200)  # TODO: BankAccount("A002", "Ben Cruz", 1200)
 
 ana.withdraw(100)
