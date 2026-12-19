@@ -16,7 +16,7 @@ def main():
     current_expenses = []
 
     while running:
-        command = input("Command: ")
+        command = input("Command: ").upper()
         if command == "spend":
             spend(current_expenses)
         elif command=="refund":
