@@ -7,12 +7,35 @@
 # TODO: withdraw(amount) takes from balance
 # TODO: rename(new_owner) raises ValueError for a blank owner, then saves the stripped owner
 # TODO: __str__ returns "A001 Ana Reyes (PHP 5,000)"
+class BankAccount:
+    def __init__(self, account_number, owner, balance:int=0):
+        self.account_number = account_number
+        self.owner = owner
+        self.balance= balance
+    def deposit(self, amount):
+       # self.balance=amount
+        if amount<=0:
+            print("invalid input")
+        else:
+            self.balance+=amount
+    def withdraw(self, amount):
+        if amount <= 0:
+            print("invalid input")
+        elif amount > self.balance:
+            print("insuficient fund")
+        else:
+            self.balance-=amount
+    def rename (self, new_name):
+        if new_name=="":
+            print("invalid input")
+        else:
+            self.owner = new_name
+    def __str__(self) -> str:
+        return f"Account Number: {self.account_number} Account Name: {self.owner} Balance: {self.balance}"
+ana = BankAccount(account_number="A001",owner="Ana Reyes", balance=500)  # TODO: BankAccount("A001", "Ana Reyes", 5000)
+ben = BankAccount(account_number="A002",owner="Ben Cruz", balance=1200)  # TODO: BankAccount("A002", "Ben Cruz", 1200)
 
-
-ana = None  # TODO: BankAccount("A001", "Ana Reyes", 5000)
-ben = None  # TODO: BankAccount("A002", "Ben Cruz", 1200)
-
-ana.withdraw(1000)
+ana.withdraw(100)
 ana.deposit(500)
 ana.rename("Ana R. Reyes")
 
