@@ -1,4 +1,6 @@
-from guizero import App
+from guizero import App, Text
 
-app = App()
+app = App(title="Sample App")
+message = Text(app, text="Hellow")
+next_message = Text(app, text="Wolrd")
 app.display()

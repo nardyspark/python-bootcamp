@@ -44,7 +44,7 @@ class BankAccount(ABC):
 
     @abstractmethod
     def calculate_fee(self):
-        raise  NotImplementedError
+        raise  NotImplementedError()
 class SavingsAccount(BankAccount):
 
     def calculate_fee(self):
@@ -64,7 +64,7 @@ ben = SavingsAccount(account_number="A002",owner="Ben Cruz", balance=1200)  # TO
 
 ana.withdraw(100)
 ana.deposit(500)
-ana.rename("Ana R. Reyes")
+ana.rename("Minard Saladino")
 
 print(ana)
 print(ben)
