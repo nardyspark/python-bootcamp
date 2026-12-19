@@ -41,6 +41,7 @@ class BankAccount(ABC):
             self.owner = new_name
     def __str__(self) -> str:
         return f"Account Number: {self.account_number} Account Name: {self.owner} Balance: {self._balance}"
+
     @abstractmethod
     def calculate_fee(self):
         raise  NotImplementedError
@@ -53,7 +54,12 @@ class CurrentAccount(BankAccount):
 
     def calculate_fee(self):
         return 15
-ana = CurrentAccount(account_number="A001",owner="Ana Reyes", balance=500)  # TODO: BankAccount("A001", "Ana Reyes", 5000)
+
+class Debit(BankAccount):
+    def calculate_fee(self):
+        return 20
+
+ana = Debit(account_number="A001",owner="Ana Reyes", balance=500)  # TODO: BankAccount("A001", "Ana Reyes", 5000)
 ben = SavingsAccount(account_number="A002",owner="Ben Cruz", balance=1200)  # TODO: BankAccount("A002", "Ben Cruz", 1200)
 
 ana.withdraw(100)
