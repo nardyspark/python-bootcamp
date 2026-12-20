@@ -16,13 +16,22 @@
     </header>
     <main>
         <a href="/accounts">Back to accounts</a>
-        <section class="card">
-            <!-- TODO: the account's Owner, Account number, and Balance -->
+        <table>
+            <tr>
+                <th>Account_Number: </th>
+                <th>Account Holder:</th>
+                <th>Account Balance:</th>
 
-            <!-- TODO (actions): one form each for Deposit and Withdraw -->
+            </tr>
+            <tr>
+                <td> {{account.account_number}}</td>
+                <td> {{account.owner}}</td>
+                <td>  {{account.balance}}</td>
 
-            <!-- TODO (edit and remove): an Edit link and a Close account button -->
-        </section>
+
+
+            </tr>
+       </table>
 
         <!-- TODO: the history, one line per entry -->
     </main>

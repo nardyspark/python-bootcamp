@@ -1,9 +1,12 @@
-def is_palindrome(text):
+def is_palindrome(text: str):
     """Return True if text reads the same forwards and backwards
 
-    Ignore case, spaces, and punctuation
-    """
-    pass
+       Ignore case, spaces, and punctuation
+       """
+    text = text.lower().replace(" ", "")
+    rev = ''.join(reversed(text))
+
+    return text == rev
 
 
 print(is_palindrome("racecar"))  # True

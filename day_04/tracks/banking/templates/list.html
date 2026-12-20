@@ -14,9 +14,25 @@
             <a href="/accounts/new">Open account</a>
         </nav>
     </header>
-    <main>
-        <h2>Accounts</h2>
-        <!-- TODO: a table with one row per account: Number, Owner (a link to its page), Balance, and a status tag -->
+    <main> <table> <tr>
+          <th>Account Number
+          <th>Account Owner
+          <th>Account Balance
+  </tr>
+          {% for account in accounts %}
+
+
+
+
+
+      <tr>
+
+          <td>{{ account.account_number }}</td>
+          <td> {{ account.owner }}</td>
+          <td>{{ account.balance }}</td>
+      </tr>
+        {% endfor %}
+  </>
     </main>
 </body>
 </html>
