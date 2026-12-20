@@ -7,6 +7,7 @@
 </head>
 <body>
     <header>
+
         <h1>Personal Banking</h1>
         <nav>
             <a href="/">Home</a>
@@ -14,10 +15,14 @@
             <a href="/accounts/new">Open account</a>
         </nav>
     </header>
-    <main> <table> <tr>
+    <main> <h1>Search:</h1> <form><input type="text" name="search"><input type="submit"><form>
+        <h1 style="text-align: center">List of Accounts</h1>
+        <table> <tr>
           <th>Account Number
           <th>Account Owner
           <th>Account Balance
+          <th>Delete Account
+          <th>Edit Account
   </tr>
           {% for account in accounts %}
 
@@ -30,6 +35,8 @@
           <td>{{ account.account_number }}</td>
           <td> {{ account.owner }}</td>
           <td>{{ account.balance }}</td>
+          <td><a href="#">Delete</td>
+          <td><a href="#">Edit</td>
       </tr>
         {% endfor %}
   </>
